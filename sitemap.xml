@@ -1,83 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/zoorassic-world.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/pet-guides.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/insectopedia.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/paleo-insectopedia.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/paleo-bestiary.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/paleo-dinopedia.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/lost-mint.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/lost-rulebook.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/lost-yard.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/lost-nations.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/lost-orchard.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/lost-front.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/lost-workshop.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/lost-atlas.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/lost-skyline.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
+<url><loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/insectopedia.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/lost-atlas.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/lost-front.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/lost-mint.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/lost-nations.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/lost-orchard.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/lost-rulebook.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/lost-skyline.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/lost-workshop.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/lost-yard.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/paleo-bestiary.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/paleo-dinopedia.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/paleo-insectopedia.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/pet-guides.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://airawildcraft.github.io/AiraWildcraft-Catalog/zoorassic-world.html</loc><lastmod>2026-12-16</lastmod></url>
 </urlset>
